@@ -9,6 +9,7 @@ from flask import (
 )
 
 from pathlib import Path
+import os
 import pandas as pd
 import joblib
 import requests
@@ -20,7 +21,7 @@ import requests
 
 app = Flask(__name__)
 
-app.secret_key = "boardmind-ai-secret-key"
+app.secret_key = os.environ.get("FLASK_SECRET_KEY", "local-development-only-change-this")
 
 BASE_DIR = Path(__file__).resolve().parent
 
