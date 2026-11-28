@@ -21,7 +21,7 @@ import requests
 
 app = Flask(__name__)
 
-app.secret_key = os.environ.get("FLASK_SECRET_KEY", "local-development-only-change-this")
+app.secret_key = os.environ.get("FLASK_SECRET_KEY") or os.urandom(32)
 
 BASE_DIR = Path(__file__).resolve().parent
 
