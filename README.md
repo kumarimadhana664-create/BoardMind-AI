@@ -53,6 +53,14 @@ The Flask application brings together business-focused AI roles and supporting d
 
 The sales-prediction endpoint also requires the saved model and preprocessor files in the `models/` directory.
 
+## Architecture
+
+See [docs/architecture.md](docs/architecture.md) for the Mermaid architecture diagram and an explanation of the current request flow.
+
+## Configuration and Security
+
+Set a strong, unique `FLASK_SECRET_KEY` environment variable before running the application in a public environment. The fallback value in the source is intended only for local development. Never commit your real secret or API keys. The Ollama inference URL and model are currently configured in `app.py`.
+
 ## Project Structure
 
 - `app.py` — Flask routes, agent prompts, Ollama calls, and prediction endpoint
@@ -71,7 +79,7 @@ Interests: Artificial Intelligence, Machine Learning, AI engineering, and web de
 
 ## Future Improvements
 
-- Move all credentials and Flask secrets to environment variables.
+- Require a strong environment-provided Flask secret in production and keep all credentials outside source control.
 - Add secure authentication and role-based access control.
 - Add automated tests and clearer error handling.
 - Document the model dataset, evaluation metrics, and limitations.
