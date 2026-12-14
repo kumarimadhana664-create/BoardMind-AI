@@ -1,55 +1,54 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Admin Panel</title>
-<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | BoardMind</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
-
 <body>
 
 <div class="dashboard">
+    <aside class="sidebar">
+        <h2>BoardMind</h2>
 
-<aside class="sidebar">
+        <ul>
+            <li><a href="/dashboard">Dashboard</a></li>
+            <li class="selected-agent"><a href="/admin">Admin Panel</a></li>
+        </ul>
+    </aside>
 
-<h2>AI Boardroom</h2>
+    <main class="content">
+        <div class="page-header">
+            <div>
+                <span class="small-title">Administration</span>
+                <h1>Admin Dashboard</h1>
+                <p>System-wide workspace counts.</p>
+            </div>
+        </div>
 
-<ul>
-<li>🏠 Dashboard</li>
-<li>🛠 Admin Panel</li>
-</ul>
+        <div class="cards">
+            <div class="card">
+                <h3>Total Users</h3>
+                <h2>250</h2>
+            </div>
 
-</aside>
+            <div class="card">
+                <h3>Companies</h3>
+                <h2>42</h2>
+            </div>
 
-<main class="content">
+            <div class="card">
+                <h3>Meetings</h3>
+                <h2>1,256</h2>
+            </div>
 
-<h1>Admin Dashboard</h1>
-
-<div class="cards">
-
-<div class="card">
-<h3>Total Users</h3>
-<h2>250</h2>
-</div>
-
-<div class="card">
-<h3>Companies</h3>
-<h2>42</h2>
-</div>
-
-<div class="card">
-<h3>AI Meetings</h3>
-<h2>1,256</h2>
-</div>
-
-<div class="card">
-<h3>Active Agents</h3>
-<h2>6</h2>
-</div>
-
-</div>
-
-</main>
-
+            <div class="card">
+                <h3>Active Roles</h3>
+                <h2>6</h2>
+            </div>
+        </div>
+    </main>
 </div>
 
 </body>

@@ -1,53 +1,54 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Meeting Scheduler</title>
-<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meeting Scheduler | BoardMind</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
-
 <body>
 
 <div class="dashboard">
+    <aside class="sidebar">
+        <h2>BoardMind</h2>
 
-<aside class="sidebar">
+        <ul>
+            <li><a href="/dashboard">Dashboard</a></li>
+            <li><a href="/digital-twin">Digital Twin</a></li>
+            <li><a href="/boardroom">Boardroom</a></li>
+            <li><a href="/debate">Board Debate</a></li>
+            <li class="selected-agent"><a href="/meeting">Meetings</a></li>
+            <li><a href="/analytics">Analytics</a></li>
+            <li><a href="/reports">Reports</a></li>
+            <li><a href="/settings">Settings</a></li>
+        </ul>
+    </aside>
 
-<h2>AI Boardroom</h2>
+    <main class="content">
+        <div class="page-header">
+            <div>
+                <span class="small-title">Planning</span>
+                <h1>Schedule Board Meeting</h1>
+                <p>Plan an executive review session and agenda item.</p>
+            </div>
+        </div>
 
-<ul>
-<li>🏠 Dashboard</li>
-<li>📅 Meeting Scheduler</li>
-</ul>
+        <div class="meeting-card">
+            <label for="meeting-title">Meeting Title</label>
+            <input id="meeting-title" type="text" placeholder="Quarterly Business Review">
 
-</aside>
+            <label for="meeting-date">Date</label>
+            <input id="meeting-date" type="date">
 
-<main class="content">
+            <label for="meeting-time">Time</label>
+            <input id="meeting-time" type="time">
 
-<h1>Schedule AI Meeting</h1>
+            <label for="meeting-question">Business Question</label>
+            <textarea id="meeting-question" rows="5" placeholder="Enter agenda or decision topic..."></textarea>
 
-<div class="meeting-card">
-
-<label>Meeting Title</label>
-
-<input type="text" placeholder="Quarterly Business Review">
-
-<label>Date</label>
-
-<input type="date">
-
-<label>Time</label>
-
-<input type="time">
-
-<label>Business Question</label>
-
-<textarea rows="5" placeholder="Enter business question..."></textarea>
-
-<button>Schedule Meeting</button>
-
-</div>
-
-</main>
-
+            <button type="button" class="btn-primary">Schedule Meeting</button>
+        </div>
+    </main>
 </div>
 
 </body>

@@ -3,38 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Boardroom Digital Twin</title>
+    <title>BoardMind</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
 
 <header>
     <div class="logo">
-        <h2>AI Boardroom</h2>
+        <h2>BoardMind</h2>
     </div>
 
     <nav>
-        <a href="#">Home</a>
-        <a href="#">Dashboard</a>
-        <a href="#">Digital Twin</a>
-        <a href="#">AI Boardroom</a>
-        <a href="#">Login</a>
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/digital-twin">Digital Twin</a>
+        <a href="/boardroom">Boardroom</a>
+        <a href="/login">Sign in</a>
     </nav>
 </header>
 
 <section class="hero">
-
-    <h1>AI Boardroom Digital Twin</h1>
-
-    <h3>An Intelligent Business Decision Operating System</h3>
-
+    <h1>BoardMind</h1>
+    <h3>Business decision workspace and executive review</h3>
     <p>
-        Make smarter business decisions using AI-powered executives,
-        Digital Twin technology, and Autonomous Debate.
+        Review company metrics, run sales forecasts, and evaluate business decisions
+        across executive, financial, sales, and workforce perspectives.
     </p>
 
-    <button>Get Started</button>
-
+    <div class="hero-actions">
+        <a href="/dashboard" class="btn">Open Dashboard</a>
+        <a href="/login" class="btn-secondary">Sign in</a>
+    </div>
 </section>
 
 </body>

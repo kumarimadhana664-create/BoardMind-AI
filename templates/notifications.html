@@ -3,56 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Notifications</title>
-   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Notifications | BoardMind</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
 
 <div class="dashboard">
-
     <aside class="sidebar">
-
-        <h2>AI Boardroom</h2>
+        <h2>BoardMind</h2>
 
         <ul>
-            <li>🏠 Dashboard</li>
-            <li>🏢 Digital Twin</li>
-            <li>🤖 AI Boardroom</li>
-            <li>🗣 Debate</li>
-            <li>📊 Analytics</li>
-            <li>📄 Reports</li>
-            <li>🔔 Notifications</li>
-            <li>⚙ Settings</li>
+            <li><a href="/dashboard">Dashboard</a></li>
+            <li><a href="/digital-twin">Digital Twin</a></li>
+            <li><a href="/boardroom">Boardroom</a></li>
+            <li><a href="/debate">Board Debate</a></li>
+            <li><a href="/analytics">Analytics</a></li>
+            <li><a href="/reports">Reports</a></li>
+            <li class="selected-agent"><a href="/notifications">Notifications</a></li>
+            <li><a href="/settings">Settings</a></li>
         </ul>
-
     </aside>
 
     <main class="content">
-
-        <h1>Notifications</h1>
+        <div class="page-header">
+            <div>
+                <span class="small-title">Alerts</span>
+                <h1>Notifications</h1>
+                <p>Recent operational and threshold updates.</p>
+            </div>
+        </div>
 
         <div class="notification-card warning">
-            <h3>⚠ High Inventory Alert</h3>
-            <p>Inventory has reached 95%. Consider reducing stock levels.</p>
+            <h3>High Inventory Alert</h3>
+            <p>Inventory has reached 95%. Consider reducing reorder quantities.</p>
         </div>
 
         <div class="notification-card success">
-            <h3>✅ Sales Target Achieved</h3>
+            <h3>Sales Target Achieved</h3>
             <p>Monthly sales target has been exceeded by 12%.</p>
         </div>
 
         <div class="notification-card info">
-            <h3>📊 AI Recommendation</h3>
-            <p>AI suggests increasing the marketing budget by 8%.</p>
+            <h3>Budget Review</h3>
+            <p>Review indicates room to increase marketing spend by 8%.</p>
         </div>
 
         <div class="notification-card danger">
-            <h3>🚨 Risk Alert</h3>
-            <p>Competitor launched a similar product in your market.</p>
+            <h3>Risk Alert</h3>
+            <p>Competitor launched a competing product in a core segment.</p>
         </div>
-
     </main>
-
 </div>
 
 </body>

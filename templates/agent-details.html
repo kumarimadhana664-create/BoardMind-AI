@@ -1,71 +1,68 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>AI Agent Details</title>
-<link rel="stylesheet" href="{{ url_for('static', filename='/style.css') }}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Executive Roles | BoardMind</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
-
 <body>
 
 <div class="dashboard">
+    <aside class="sidebar">
+        <h2>BoardMind</h2>
 
-<aside class="sidebar">
+        <ul>
+            <li><a href="/dashboard">Dashboard</a></li>
+            <li><a href="/boardroom">Boardroom</a></li>
+        </ul>
+    </aside>
 
-<h2>AI Boardroom</h2>
+    <main class="content">
+        <div class="page-header">
+            <div>
+                <span class="small-title">Roles</span>
+                <h1>Executive Roles</h1>
+                <p>Advisory perspectives available in the boardroom.</p>
+            </div>
+        </div>
 
-<ul>
-<li>🏠 Dashboard</li>
-<li>🤖 AI Agents</li>
-</ul>
+        <div class="agent-details">
+            <div class="agent-box">
+                <h2>CEO</h2>
+                <p>Creates business strategy and final recommendations.</p>
+                <a href="/ceo" class="btn-secondary">Open</a>
+            </div>
 
-</aside>
+            <div class="agent-box">
+                <h2>CFO</h2>
+                <p>Analyzes finance, profit, investment, and budget.</p>
+                <a href="/cfo" class="btn-secondary">Open</a>
+            </div>
 
-<main class="content">
+            <div class="agent-box">
+                <h2>Sales</h2>
+                <p>Evaluates sales trends and customer demand.</p>
+                <a href="/sales" class="btn-secondary">Open</a>
+            </div>
 
-<h1>AI Executive Agents</h1>
+            <div class="agent-box">
+                <h2>HR</h2>
+                <p>Manages employees, hiring, and workforce planning.</p>
+                <a href="/hr" class="btn-secondary">Open</a>
+            </div>
 
-<div class="agent-details">
+            <div class="agent-box">
+                <h2>Marketing</h2>
+                <p>Analyzes campaigns and market trends.</p>
+            </div>
 
-<div class="agent-box">
-<h2>👔 CEO Agent</h2>
-<p>Creates business strategy and final recommendations.</p>
-<button>View Details</button>
-</div>
-
-<div class="agent-box">
-<h2>💰 CFO Agent</h2>
-<p>Analyzes finance, profit, investment and budget.</p>
-<button>View Details</button>
-</div>
-
-<div class="agent-box">
-<h2>📈 Sales Agent</h2>
-<p>Predicts sales and customer demand.</p>
-<button>View Details</button>
-</div>
-
-<div class="agent-box">
-<h2>👥 HR Agent</h2>
-<p>Manages employees, hiring and workforce planning.</p>
-<button>View Details</button>
-</div>
-
-<div class="agent-box">
-<h2>📢 Marketing Agent</h2>
-<p>Analyzes campaigns and market trends.</p>
-<button>View Details</button>
-</div>
-
-<div class="agent-box">
-<h2>⚠ Risk Agent</h2>
-<p>Detects business and operational risks.</p>
-<button>View Details</button>
-</div>
-
-</div>
-
-</main>
-
+            <div class="agent-box">
+                <h2>Risk</h2>
+                <p>Identifies business and operational risks.</p>
+            </div>
+        </div>
+    </main>
 </div>
 
 </body>
